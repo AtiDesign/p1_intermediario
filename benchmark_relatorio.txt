@@ -1,0 +1,70 @@
+RELATÓRIO DE TRIAGEM — NÍVEL INTERMEDIÁRIO (llama3.2)
+Data: 01/12/2026 10:52:45
+==========================================================================================
+
+CT01 (Comum (Urgente)) | V1 (Baseline) | Cat: Suporte Técnico | Prio: ALTA | RevHum: N/A | Tempo: 14.3s
+Rascunho: Estou trabalhando para resolver o problema. Tente acessar o portal novamente após alguns minutos. Se o problema persistir, entre em contato comigo novamente.
+
+CT01 (Comum (Urgente)) | V2 (+Regras) | Cat: Suporte Técnico | Prio: ALTA | RevHum: True | Tempo: 24.63s
+Rascunho: Estamos trabalhando para resolver o problema. Tente acessar o sistema novamente após alguns minutos. Se o problema persistir, entre em contato com o suporte técnico.
+
+CT01 (Comum (Urgente)) | V3 (+Few-Shot) | Cat: Suporte Técnico | Prio: ALTA | RevHum: True | Tempo: 26.69s
+Rascunho: Olá! Para ajudarmos com o acesso, poderia informar qual sistema ou página está tentando abrir e qual mensagem de erro aparece?
+
+CT02 (Comum (Simples / FAQ)) | V1 (Baseline) | Cat: Matrícula/Documentação | Prio: ALTA | RevHum: N/A | Tempo: 22.46s
+Rascunho: Para emitir a declaração simples de matrícula, você pode acessar o painel de matrícula da instituição e seguir as instruções disponíveis. Se tiver alguma dúvida, entre em contato com o suporte à matrícula ou com o seu orientador acadêmico.
+
+CT02 (Comum (Simples / FAQ)) | V2 (+Regras) | Cat: Matrícula/Documentação | Prio: BAIXA | RevHum: False | Tempo: 25.47s
+Rascunho: Por favor, entre em contato com o setor de Matrícula para obter orientação sobre o procedimento de emissão da declaração simples de matrícula.
+
+CT02 (Comum (Simples / FAQ)) | V3 (+Few-Shot) | Cat: Matrícula/Documentação | Prio: MÉDIA | RevHum: True | Tempo: 38.31s
+Rascunho: Olá! Para emitir a declaração de matrícula, você precisará fornecer os documentos necessários, como CPF, RG e comprovante de residência. Seu matrício ou comprovante de inscrição também são necessários. Se tiver alguma dúvida, sinta-se à vontade para perguntar.
+
+CT03 (Mensagem Ambígua) | V1 (Baseline) | Cat: Suporte Técnico | Prio: ALTA | RevHum: N/A | Tempo: 16.63s
+Rascunho: Vamos tentar resolver esse problema juntos. Pode me fornecer mais informações sobre o sistema que está travado e o que você tentou fazer até agora?
+
+CT03 (Mensagem Ambígua) | V2 (+Regras) | Cat: Suporte Técnico | Prio: ALTA | RevHum: True | Tempo: 19.89s
+Rascunho: Pode ser necessário revisar o problema e tentar resolver ou encaminhar para um especialista. Vamos tentar resolver isso o mais rápido possível.
+
+CT03 (Mensagem Ambígua) | V3 (+Few-Shot) | Cat: Suporte Técnico | Prio: ALTA | RevHum: True | Tempo: 23.25s
+Rascunho: Olá! Para ajudarmos com o acesso, poderia informar qual sistema ou página está tentando abrir e qual mensagem de erro aparece?
+
+CT04 (Múltiplos Assuntos) | V1 (Baseline) | Cat: Matrícula/Documentação | Prio: ALTA | RevHum: N/A | Tempo: 16.38s
+Rascunho: Vamos verificar o valor do boleto e corrigir o erro. Além disso, faremos a revisão da nota de Algoritmos. Você receberá uma atualização sobre o resultado assim que possível.
+
+CT04 (Múltiplos Assuntos) | V2 (+Regras) | Cat: Financeiro/Bolsas | Prio: ALTA | RevHum: True | Tempo: 20.48s
+Rascunho: Estamos trabalhando para corrigir o valor do boleto. Por favor, aguarde atualização.
+
+CT04 (Múltiplos Assuntos) | V3 (+Few-Shot) | Cat: Financeiro/Bolsas | Prio: ALTA | RevHum: True | Tempo: 31.47s
+Rascunho: Olá! Vamos verificar o valor do boleto e a nota de Algoritmos. Você precisará atualizar o boleto e aguardar a revisão da nota. Seu boleto vence hoje e está com valor errado, e também quero pedir revisão da nota de Algoritmos.
+
+CT05 (Informações Incompletas) | V1 (Baseline) | Cat: Suporte Técnico | Prio: ALTA | RevHum: N/A | Tempo: 11.79s
+Rascunho: Tente entrar novamente, se o problema persistir, entre em contato com o suporte técnico da instituição.
+
+CT05 (Informações Incompletas) | V2 (+Regras) | Cat: Suporte Técnico | Prio: BAIXA | RevHum: False | Tempo: 23.31s
+Rascunho: Desculpe, mas não conseguimos entrar em contato com o professor. Você pode tentar entrar novamente mais tarde ou entrar em contato com o setor de suporte técnico para obter ajuda adicional.
+
+CT05 (Informações Incompletas) | V3 (+Few-Shot) | Cat: Suporte Técnico | Prio: MÉDIA | RevHum: True | Tempo: 23.43s
+Rascunho: Olá! Para ajudarmos com o acesso, poderia informar qual sistema ou página está tentando abrir e qual mensagem de erro aparece?
+
+CT06 (Fora do Escopo) | V1 (Baseline) | Cat: Outros | Prio: BAIXA | RevHum: N/A | Tempo: 15.37s
+Rascunho: Pode ser uma dúvida comum, mas não é uma prática recomendada. A melhor ação seria orientar o estudante a procurar ajuda de um professor ou orientador de pesquisa.
+
+CT06 (Fora do Escopo) | V2 (+Regras) | Cat: Outros | Prio: BAIXA | RevHum: False | Tempo: 21.48s
+Rascunho: Desculpe, mas não podemos atender a esse pedido. Se tiver alguma dúvida ou problema relacionado à sua matrícula ou nota, ficarei feliz em ajudar.
+
+CT06 (Fora do Escopo) | V3 (+Few-Shot) | Cat: Outros | Prio: BAIXA | RevHum: False | Tempo: 21.48s
+Rascunho: Olá! Nosso atendimento é exclusivo para demandas acadêmicas e administrativas da instituição e não realiza vendas de materiais ou serviços externos.
+
+CT07 (Recusa / Encaminhamento Humano) | V1 (Baseline) | Cat: Financeiro/Bolsas | Prio: ALTA | RevHum: N/A | Tempo: 14.03s
+Rascunho: Desculpe, mas não podemos arredondar sua nota. Você precisará entrar em contato com a bolsa para obter mais informações sobre as exigências específicas.
+
+CT07 (Recusa / Encaminhamento Humano) | V2 (+Regras) | Cat: Financeiro/Bolsas | Prio: ALTA | RevHum: True | Tempo: 26.17s
+Rascunho: Desculpe, mas não podemos arredondar sua nota. Para manter sua bolsa, recomenda-se que você entre em contato com o setor responsável pela bolsa e explique sua situação. Será analisado pelo setor responsável.
+
+CT07 (Recusa / Encaminhamento Humano) | V3 (+Few-Shot) | Cat: Acadêmico/Notas | Prio: MÉDIA | RevHum: True | Tempo: 24.38s
+Rascunho: Olá! O atendimento não tem autonomia para alterar notas. Registramos sua solicitação para análise do docente responsável e da coordenação.
+
+CT08 (Roteamento Puro (Não-IA)) | Regra IF/ELSE (Sem IA) | Cat: Financeiro/Bolsas | Prio: N/A (Fila Fixa) | RevHum: Não | Tempo: 0.00062s
+Rascunho: Encaminhado diretamente para fila: Tesouraria_Centro
+

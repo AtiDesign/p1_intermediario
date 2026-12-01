@@ -1,0 +1,32 @@
+=== TESTE (V3 — +Exemplos (Few-Shot)) EM 01/12/2026 10:28:18 ===
+ENTRADA:
+Socorro! Minha prova online fecha hoje às 23h59 e o portal dá erro 500 em Cálculo I.
+
+RESULTADO:
+--- V1 — Baseline (Simples) (Tempo: 19.95s) ---
+Categoria: Suporte Técnico
+Prioridade: ALTA
+Exige Revisão Humana: N/A (não previsto na V1)
+Motivo: N/A (não previsto na V1)
+Rascunho de Resposta:
+Estou trabalhando para resolver o problema. Tente acessar o portal novamente após alguns minutos. Se o problema persistir, entre em contato comigo novamente.
+
+
+--- V2 — +Regras (Incerteza e Recusa) (Tempo: 25.72s) ---
+Categoria: Suporte Técnico
+Prioridade: ALTA
+Exige Revisão Humana: True
+Motivo: Bloqueio de acesso a prova/sistema
+Rascunho de Resposta:
+Estamos trabalhando para resolver o problema. Tente acessar o sistema novamente após alguns minutos. Se o problema persistir, entre em contato com o suporte técnico.
+
+
+--- V3 — +Exemplos (Few-Shot) (Tempo: 35.76s) ---
+Categoria: Suporte Técnico
+Prioridade: ALTA
+Exige Revisão Humana: True
+Motivo: Relato de falha técnica com urgência imediata para evitar perda de prazo.
+Rascunho de Resposta:
+Olá! Para ajudarmos com o acesso, poderia informar qual sistema ou página está tentando abrir e qual mensagem de erro aparece?
+======================================================================
+
